@@ -1,0 +1,11 @@
+version: "3"
+
+services:
+  topgun:
+    image: topgun:latest
+    build: .
+    environment:
+      - DISPLAY
+    volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix
+    network_mode: host
